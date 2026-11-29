@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>I-Net</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0E2233">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="I-Net">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <header class="rail">
+    <a class="brand" href="#week" aria-label="I-Net, home">
+      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".45"/><circle cx="16" cy="16" r="7.5" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".7"/><circle cx="16" cy="16" r="2.6" fill="var(--accent-on-rail)"/><circle cx="25" cy="9" r="2.2" fill="currentColor"/><circle cx="7" cy="21" r="1.8" fill="currentColor"/><path d="M16 16L25 9M16 16L7 21" stroke="currentColor" stroke-width="1.2"/></svg>
+      <span><strong>I-Net</strong><small>Insurance network</small></span>
+    </a>
+    <button id="rail-find" class="rail-find" type="button" aria-label="Find a person, firm or opportunity"></button>
+    <nav id="nav" aria-label="Screens"></nav>
+    <div id="status" class="status" role="status"></div>
+  </header>
+  <div class="stage">
+    <div id="banner"></div>
+    <main id="view" class="view"></main>
+  </div>
+</div>
+<div id="drawer"></div>
+<div id="modal-root"></div>
+<div id="toasts" aria-live="polite"></div>
+
+<script src="vendor/d3.min.js"></script>
+<!-- core -->
+<script src="js/core/ns.js"></script>
+<script src="js/core/nav.js"></script>
+<script src="js/core/config.js"></script>
+<script src="js/core/device.js"></script>
+<script src="js/core/store.js"></script>
+<script src="js/core/changelog.js"></script>
+<script src="js/core/spend.js"></script>
+<script src="js/core/homes.js"></script>
+<script src="js/core/ai.js"></script>
+<!-- logic: no screen code in here -->
+<script src="js/logic/seniority.js"></script>
+<script src="js/logic/health.js"></script>
+<script src="js/logic/graph.js"></script>
+<script src="js/logic/linkedin.js"></script>
+<script src="js/logic/importer.js"></script>
+<script src="js/logic/firms.js"></script>
+<script src="js/logic/landscape.js"></script>
+<script src="js/logic/opps.js"></script>
+<!-- shared interface pieces -->
+<script src="js/ui/ui.js"></script>
+<script src="js/ui/gestures.js"></script>
+<!-- features -->
+<script src="js/features/lock.js"></script>
+<script src="js/features/drafts.js"></script>
+<script src="js/features/logging.js"></script>
+<script src="js/features/scan.js"></script>
+<script src="js/features/firmid.js"></script>
+<script src="js/features/firmprofile.js"></script>
+<script src="js/features/firmlinks.js"></script>
+<script src="js/features/marketdata.js"></script>
+<script src="js/features/relay.js"></script>
+<script src="js/features/gmail.js"></script>
+<script src="js/features/radar.js"></script>
+<script src="js/features/forms.js"></script>
+<script src="js/features/detail.js"></script>
+<script src="js/features/find.js"></script>
+<!-- screens -->
+<script src="js/views/week.js"></script>
+<script src="js/views/opps.js"></script>
+<script src="js/views/contacts.js"></script>
+<script src="js/views/firms.js"></script>
+<script src="js/views/landscape.js"></script>
+<script src="js/views/map.js"></script>
+<script src="js/views/paths.js"></script>
+<script src="js/views/updates.js"></script>
+<script src="js/views/prospects.js"></script>
+<script src="js/views/settings.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

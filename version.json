@@ -1,0 +1,4 @@
+{
+  "version": "3.4.1",
+  "notes": "No account name anywhere in the code; relay setup reads this app's own address."
+}

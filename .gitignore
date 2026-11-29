@@ -1,0 +1,12 @@
+# This repository is public. Data never goes here.
+*.json
+!version.json
+*backup*
+*starter-data*
+inet-data*
+networking-tool-data*
+Connections.csv
+*.csv
+_test.html
+.DS_Store
+.env*
