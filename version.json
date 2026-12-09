@@ -1,4 +1,4 @@
 {
-  "version": "3.4.1",
-  "notes": "No account name anywhere in the code; relay setup reads this app's own address."
+  "version": "3.5.0",
+  "notes": "New look: new app icon, one clean typeface, lighter sidebar, calmer colours, refreshed dark mode."
 }

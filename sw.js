@@ -1,7 +1,7 @@
 /* Offline support. Online: always fetch the newest app files (checked with the server every time, so a new
    version never mixes with old files) and keep a copy. Offline: serve the copy.
    Only this app's own files are touched; calls to Claude and Google pass straight through. */
-const CACHE = 'inet-v18';
+const CACHE = 'inet-v19';
 self.addEventListener('install', function () { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (keys) {

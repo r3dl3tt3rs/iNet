@@ -2,7 +2,7 @@
    To add a screen: write the view file, add it to ROUTES, add its script tag in index.html. */
 (function (NW) {
   'use strict';
-  NW.VERSION = '3.4.1';   // keep in step with version.json
+  NW.VERSION = '3.5.0';   // keep in step with version.json
   const h = NW.h, U = NW.util, ui = NW.ui;
   const ROUTES = [
     { id: 'week',     label: 'This week',     short: 'Week',     icon: 'week' },
